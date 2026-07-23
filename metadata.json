@@ -1,0 +1,6 @@
+{
+  "name": "Astraea - 3D Cosmic Experience",
+  "description": "Immersive futuristic 3D galaxy landing page with interactive particles, orbiting celestial bodies, glassmorphism UI, and cinematic animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
